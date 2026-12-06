@@ -2,9 +2,9 @@
 
 #include <genesis.h>
 #include <resources.h>
-#include "graphics/text.h"
-#include "graphics/textbox.h"
-#include "graphics/strutils.h"
+#include "../graphics/text.h"
+#include "../graphics/textbox.h"
+#include "../graphics/strutils.h"
 #include "savedata.h"
 #include "state_menu.h"
 #include "../globals.h"

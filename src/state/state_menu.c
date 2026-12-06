@@ -3,13 +3,13 @@
 #include <genesis.h>
 #include <resources.h>
 
-#include "save/save.h"
+#include "../save/save.h"
 #include "savedata.h"
 #include "state_world.h"
 
-#include "graphics/level.h"
+#include "../graphics/level.h"
 
-#include "graphics/text.h"
+#include "../graphics/text.h"
 //#include "graphics/textbox.h"
 #include "../globals.h"
 

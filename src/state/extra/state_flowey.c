@@ -823,11 +823,11 @@ void helper_scene_state() {
 
                 SPR_setVisibility(battle.pellets[i].spr, HIDDEN);
 
-                f16 x_adj = fix16Mul(cosFix16(i * 32), FIX16(32.0));
-                f16 y_adj = fix16Mul(sinFix16(i * 32), FIX16(32.0));
+                f16 x_adj = F16_mul(cosFix16(i * 32), FIX16(32.0));
+                f16 y_adj = F16_mul(sinFix16(i * 32), FIX16(32.0));
 
-                battle.pellets[i].x = battle.heart_x + fix16ToInt(x_adj);
-                battle.pellets[i].y = battle.heart_y + fix16ToInt(y_adj);
+                battle.pellets[i].x = battle.heart_x + F16_toInt(x_adj);
+                battle.pellets[i].y = battle.heart_y + F16_toInt(y_adj);
 
                 SPR_setPosition(battle.pellets[i].spr, battle.pellets[i].x,
                                 battle.pellets[i].y);

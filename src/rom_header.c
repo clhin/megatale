@@ -1,17 +1,17 @@
-#include "genesis.h"
+#include <genesis.h>
 
 __attribute__((externally_visible))
 const ROMHeader rom_header = {
-#if (ENABLE_BANK_SWITCH != 0)
-    "SEGA SSF        ",
-#elif (MODULE_MEGAWIFI != 0)
+#if (MODULE_MEGAWIFI  && (MEGAWIFI_IMPLEMENTATION & MEGAWIFI_IMPLEMENTATION_MW_CART))
     "SEGA MEGAWIFI   ",
+#elif (ENABLE_BANK_SWITCH != 0)
+    "SEGA SSF        ",
 #else
     "SEGA MEGA DRIVE ",
 #endif
-    "(C)CLH+KC+JD+CC",
-    "SEGATALE",
-    "SEGATALE",
+    "(C)CHASEH+KC   ",
+    "MEGATALE                                       ",
+    "MEGATALE                                       ",
     "GM 00000000-00",
     0x000,
     "JD              ",
@@ -28,6 +28,6 @@ const ROMHeader rom_header = {
     0x00200000,
     0x0020FFFF,
     "            ",
-    "Undertale, for the sega genesis.",
+    "Undertale, for the sega genesis.       ",
     "JUE             "
 };
